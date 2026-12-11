@@ -15,16 +15,16 @@ class Solution:
         
         if not (isa and isb and isc):
             return False
-        
-        for i in a:
-            for j in b:
-                for k in c:
-                    cand_a = max(triplets[i][0], triplets[j][0], triplets[k][0]) 
-                    cand_b = max(triplets[i][1], triplets[j][1], triplets[k][1]) 
-                    cand_c = max(triplets[i][2], triplets[j][2], triplets[k][2])
-                    if (cand_a == target[0]) and (cand_b == target[1]) and (cand_c == target[2]):
-                        return True
-        
-        return False
 
+        return True if a and b and c else False # The construction of target is garanteed if a, b, and c are non empty
+        
+        # for i in a:
+        #     for j in b:
+        #         for k in c:
+        #             cand_a = max(triplets[i][0], triplets[j][0], triplets[k][0]) 
+        #             cand_b = max(triplets[i][1], triplets[j][1], triplets[k][1]) 
+        #             cand_c = max(triplets[i][2], triplets[j][2], triplets[k][2])
+        #             if (cand_a == target[0]) and (cand_b == target[1]) and (cand_c == target[2]):
+        #                 return True
+        
             
