@@ -9,17 +9,17 @@ class Solution:
                     return k
             return indx
         
-        seen = set()
+        # seen = set()
         while i < len(s):
             start = i
             end = isThere(i, start)
-            seen.add(i)
+            # seen.add(i)
             j = i+1
             while j < end:
-                if s[j] in seen:
-                    j += 1
-                    continue
-                seen.add(j)
+                # if s[j] in seen:
+                #     j += 1
+                #     continue
+                # seen.add(j)
                 new_end = isThere(j, end)
                 if new_end != j:
                     end = new_end
